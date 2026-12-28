@@ -10,15 +10,18 @@
     "dist:win64": "electron-builder --win --x64"
   },
   "devDependencies": {
-    "@electron/rebuild": "^4.0.4",
-    "electron": "^42.0.0",
-    "electron-builder": "^26.8.1"
+    "@electron/rebuild": "^4.2.1",
+    "electron": "^42.11.18",
+    "electron-builder": "^26.18.0"
   },
   "overrides": {
-    "tar": "^7.5.11",
-    "glob": "^10.5.0",
+    "tar": "^8.0.2",
+    "node-gyp": "^13.2.0",
+    "minimatch": "^11.0.8",
+    "glob": "^14.0.2",
     "@tootallnate/once": "^3.0.1",
-    "socks": "^2.8.5"
+    "socks": "^2.8.5",
+    "semver@>=7.0.0 <7.8.6": "^7.8.6"
   },
   "build": {
     "appId": "com.nightdev.pussh",
