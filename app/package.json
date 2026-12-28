@@ -21,12 +21,17 @@
     "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
-    "@electron/rebuild": "^4.0.3"
+    "@electron/rebuild": "^4.2.1"
   },
   "overrides": {
-    "debug": "^4.3.1"
+    "debug": "^4.3.1",
+    "tar": "^8.0.2",
+    "node-gyp": "^13.2.0",
+    "minimatch": "^11.0.8",
+    "glob": "^14.0.2",
+    "semver@>=7.0.0 <7.8.6": "^7.8.6"
   },
   "scripts": {
-    "postinstall": "electron-rebuild -v 42.0.0"
+    "postinstall": "electron-rebuild -v 42.11.18"
   }
 }
